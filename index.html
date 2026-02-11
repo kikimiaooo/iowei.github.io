@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>酉維工程顧問有限公司｜專業工程顧問</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.9;
+      color: #2b2b2b;
+      background-color: #f4f6f8;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #fff;
+      padding: 90px 20px;
+      text-align: center;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+    }
+    header .hero {
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      letter-spacing: 3px;
+    }
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+    nav {
+      background-color: #ffffff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 12px 0;
+    }
+    nav li { margin: 0 22px; }
+    nav a {
+      text-decoration: none;
+      color: #1f4e79;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 70px 20px;
+    }
+    section h2 {
+      color: #1f4e79;
+      margin-bottom: 25px;
+      font-size: 1.8rem;
+    }
+    .about {
+      font-size: 1.05rem;
+    }
+    .values {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+    .value-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+    .value-card h3 {
+      margin-top: 0;
+      color: #1f4e79;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .service {
+      background-color: #ffffff;
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+    footer {
+      background-color: #1f4e79;
+      color: #ffffff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    footer p {
+      margin: 6px 0;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <h1>酉維工程顧問有限公司</h1>
+    <p>以專業工程技術，打造值得信賴的公共建設</p>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#about">關於酉維</a></li>
+    <li><a href="#values">核心理念</a></li>
+    <li><a href="#services">專業服務</a></li>
+    <li><a href="#contact">聯絡我們</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <h2>關於酉維</h2>
+  <p class="about">
+    酉維工程顧問有限公司成立於民國九十一年，為專注於公共工程與基礎建設之專業工程顧問公司。
+    多年來深耕地方工程領域，服務對象涵蓋各級政府機關與公共單位，
+    致力於提供兼顧安全、品質與永續性的工程解決方案。
+    <br/><br/>
+    我們相信，工程不只是結構與數據，更是對環境、使用者與未來負責的專業承諾。
+  </p>
+</section>
+
+<section id="values">
+  <h2>核心理念</h2>
+  <div class="values">
+    <div class="value-card">
+      <h3>專業為本</h3>
+      <p>以嚴謹的工程知識與豐富實務經驗，確保每一項成果符合規範與品質要求。</p>
+    </div>
+    <div class="value-card">
+      <h3>誠信負責</h3>
+      <p>秉持誠信原則，對業主、使用者及社會負責，建立長期信賴關係。</p>
+    </div>
+    <div class="value-card">
+      <h3>整合思維</h3>
+      <p>結合土木、景觀與環境觀點，提供兼顧功能與美感的整合式工程服務。</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>專業服務</h2>
+  <div class="services">
+    <div class="service">土木工程規劃與設計<br/>道路、排水、橋梁及相關基礎建設</div>
+    <div class="service">公共工程監造<br/>施工品質、安全與進度管控</div>
+    <div class="service">景觀與環境改善規劃<br/>公共空間與周邊環境整合設計</div>
+    <div class="service">工程測量與技術顧問<br/>提供專業分析與決策支援</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>聯絡我們</h2>
+  <p>公司名稱｜酉維工程顧問有限公司</p>
+  <p>公司地址｜新竹縣竹北市</p>
+  <p>服務項目｜工程規劃設計・監造・技術顧問</p>
+  <p>※ 聯絡電話與電子郵件可依實際需求補充</p>
+</section>
+
+<footer>
+  <p>© 酉維工程顧問有限公司</p>
+  <p>Yu-Wei Engineering Consultants Co., Ltd.</p>
+</footer>
+
+</body>
+</html>
